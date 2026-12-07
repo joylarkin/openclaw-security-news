@@ -712,7 +712,7 @@ Updated regularly.
 * [Jamf Threat Labs - GhostClaw expands beyond npm: GitHub repositories and AI workflows deliver macOS infostealer - March 20, 2026](https://www.jamf.com/blog/ghostclaw-ghostloader-malware-github-repositories-ai-workflows/?utm_source=openclaw-security-news)
 * [Ox Security - OpenClaw Developers Targeted in Crypto-Wallet Phishing Attack - March 18, 2026](https://www.ox.security/blog/openclaw-github-phishing-crypto-wallet-attack/?utm_source=openclaw-security-news)
 * [ReversingLabs - OpenClaw lesson: AI agents are a black hole - March 18, 2026](https://www.reversinglabs.com/blog/openclaw-ai-agents-black-hole-risks?utm_source=openclaw-security-news)
-* [MintMCP - OpenClaw's 92 Security Advisories: A Complete Breakdown for CISOs - March 12, 2026](https://www.mintmcp.com/blog/openclaw-92-security-advisories?utm_source=openclaw-security-news)
+* [Mintive (formerly MintMCP) - OpenClaw's 92 Security Advisories: A Complete Breakdown for CISOs - March 12, 2026](https://mintive.com/blog/openclaw-92-security-advisories?utm_source=openclaw-security-news)
 * [Socket.dev - OpenClaw Advisory Surge Highlights Gaps Between GHSA and CVE Tracking - March 10, 2026](https://socket.dev/blog/openclaw-advisory-surge-highlights-gaps-between-ghsa-and-cve-tracking?utm_source=openclaw-security-news)
 * [ReversingLabs - OpenClaw and AI risk: 3 AppSec lessons - March 10, 2026](https://www.reversinglabs.com/blog/openclaw-agentic-ai-risk?utm_source=openclaw-security-news)
 * [TrendMicro - CISOs in a Pinch: A Security Analysis of OpenClaw - March 10, 2026](https://www.trendmicro.com/en/research/26/c/cisos-in-a-pinch-a-security-analysis-openclaw.html?utm_source=openclaw-security-news)
