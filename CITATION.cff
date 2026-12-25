@@ -2,7 +2,6 @@ cff-version: 1.2.0
 message: "If you use this project, please cite it as below."
 title: "OpenClaw Security News"
 type: dataset
-preferred-citation.type: software
 authors:
   - family-names: Larkin
     given-names: Joy
@@ -18,7 +17,7 @@ keywords:
   - openclaw news
   - openclaw cve
 license: MIT
-date-released: 2026
+date-released: "2026-02-18"
 preferred-citation:
   type: software
   title: "OpenClaw Security News"
